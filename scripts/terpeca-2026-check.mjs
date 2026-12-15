@@ -1,0 +1,59 @@
+import fs from "node:fs";
+import vm from "node:vm";
+import assert from "node:assert/strict";
+
+const root = new URL("../", import.meta.url);
+const read = (file) => fs.readFileSync(new URL(file, root), "utf8");
+const fixture = Array.from({ length: 100 }, (_, i) => ({
+  id: "fixture-2026-" + (i + 1), rank: i + 1, year: 2026, source: "terpeca",
+  title: "Test winner " + (i + 1), city: "Paris", country: "Frankreich", coords: [48.85, 2.35], provider: "Test provider",
+}));
+const app = read("src/app.js").replace(/\}\(\)\);\s*$/, "window.qa = { ui, planningRooms, planningRoomById, isPlanningCatalogSource, renderPlanningView, renderMapView, getMapEntries };}());");
+assert.notEqual(app, read("src/app.js"));
+function setup(winners, loadPublished = false) {
+  const box = {
+    window: { location: { search: "?qa", href: "http://localhost/?qa", pathname: "/", hash: "" },
+      history: { replaceState() {} }, T2E_CONFIG: {}, T2E_TERPECA_2026: winners },
+    document: { getElementById: () => ({}), addEventListener() {} },
+    localStorage: { getItem: () => null, setItem() {} }, console, URLSearchParams, URL, setTimeout, clearTimeout, Intl,
+  };
+  vm.runInNewContext(read("src/planning-data.js"), box);
+  if (loadPublished) vm.runInNewContext(read("src/planning-terpeca-2026.js"), box);
+  vm.runInNewContext(app, box);
+  return { qa: box.window.qa, published: box.window.T2E_TERPECA_2026 };
+}
+for (const winners of [[], fixture.slice(0, 99), [...fixture.slice(0, 99), fixture[98]]]) {
+  const { qa } = setup(winners);
+  assert.equal(qa.isPlanningCatalogSource("terpeca-2026"), false);
+  assert.doesNotMatch(qa.renderPlanningView(), /TERPECA 2026/);
+  assert.doesNotMatch(qa.renderMapView(), /TERPECA 2026/);
+}
+const { qa } = setup(fixture);
+assert.equal(qa.planningRooms("terpeca").length, 100);
+assert.ok(qa.planningRooms("escaperoomers").length > 100);
+assert.equal(qa.planningRooms("terpeca-2026").length, 100);
+assert.equal(qa.planningRoomById("fixture-2026-1").rank, 1);
+for (const html of [qa.renderPlanningView(), qa.renderMapView()]) {
+  assert.match(html, /TERPECA 2025 \(100\)/);
+  assert.match(html, /TERPECA 2026 \(100\)/);
+  assert.match(html, /EscapeRoomers/);
+}
+qa.ui.planningSource = "terpeca-2026";
+assert.match(qa.renderPlanningView(), /Test winner 1/);
+qa.ui.mapSource = "terpeca-2026";
+qa.ui.mapRegion = "all";
+qa.ui.mapPlanningStatus = "all";
+assert.equal(qa.getMapEntries().length, 100);
+assert.ok(qa.getMapEntries().every(({ entry }) => entry.year === 2026));
+const published = setup(undefined, true);
+if (published.published.length) {
+  const ids = new Set(published.published.map((row) => row.id));
+  assert.equal(ids.size, 100);
+  assert.ok(published.published.every((row, i) => row.rank === i+1 && row.title && row.provider && row.city && row.country));
+  assert.equal(published.qa.planningRooms("terpeca-2026").length, 100);
+  assert.match(published.qa.renderMapView(), /TERPECA 2026 \(100\)/);
+} else {
+  assert.equal(published.qa.isPlanningCatalogSource("terpeca-2026"), false);
+}
+console.log("TERPECA 2026 checks passed: readiness gate, both selectors, rank/ID lookup, map, 2025/ER compatibility.");
+

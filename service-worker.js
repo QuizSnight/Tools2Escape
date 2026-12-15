@@ -1,4 +1,4 @@
-const CACHE_NAME = "tools2escape-v34";
+const CACHE_NAME = "tools2escape-v35";
 const SHARE_DB_NAME = "tools2escape-share-target";
 const SHARE_DB_VERSION = 1;
 const SHARE_STORE_NAME = "shares";
@@ -11,6 +11,7 @@ const APP_SHELL = [
   "./src/config.js",
   "./src/seed-data.js",
   "./src/planning-data.js",
+  "./src/planning-terpeca-2026.js",
   "./src/app.js",
   "./icons/icon-192.png",
   "./icons/icon-512.png",

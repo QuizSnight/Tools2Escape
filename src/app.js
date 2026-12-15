@@ -17,6 +17,18 @@
     terpeca: [],
     escaperoomers: [],
   };
+  const planningTerpeca2026 = window.T2E_TERPECA_2026;
+  const terpeca2026Ranks = new Set(Array.isArray(planningTerpeca2026) ? planningTerpeca2026.map((room) => room?.rank) : []);
+  const terpeca2026 = planningTerpeca2026?.length === 100 && terpeca2026Ranks.size === 100 &&
+    planningTerpeca2026.every((room) => room?.year === 2026 && room.source === "terpeca" &&
+      Number.isInteger(room.rank) && room.rank >= 1 && room.rank <= 100) ? planningTerpeca2026 : [];
+  const planningCatalogSources = new Map([
+    ["terpeca", { label: `TERPECA ${planningData.terpecaYear || 2025}`, rooms: planningData.terpeca }],
+    ...(terpeca2026.length ? [["terpeca-2026", { label: "TERPECA 2026", rooms: terpeca2026 }]] : []),
+    ["escaperoomers", { label: "EscapeRoomers", rooms: planningData.escaperoomers }],
+  ]);
+  const allPlanningRooms = [...planningCatalogSources.values()].flatMap(({ rooms }) => rooms);
+
   const seed = window.T2E_SEED_DATA || {
     version: 1,
     sourceFile: "",
@@ -1844,7 +1856,7 @@
 
   function getMapEntries() {
     const query = normalize(ui.mapSearch);
-    if (["terpeca", "escaperoomers"].includes(ui.mapSource)) {
+    if (isPlanningCatalogSource(ui.mapSource)) {
       if (mapRequiresPlanningRegionSelection()) return [];
       return planningRooms(ui.mapSource)
         .map((room) => ({ type: "catalog", entry: room }))
@@ -2539,12 +2551,21 @@
     return trips[0]?.id || "";
   }
 
+  function isPlanningCatalogSource(source) {
+    return planningCatalogSources.has(source);
+  }
+
+  function planningSourceOptions(selected) {
+    return [...planningCatalogSources.entries()].map(([key, { label, rooms }]) =>
+      selectOption(key, `${label} (${rooms.length})`, selected)).join("");
+  }
+
   function planningRooms(source = ui.planningSource) {
-    return source === "escaperoomers" ? planningData.escaperoomers : planningData.terpeca;
+    return planningCatalogSources.get(source)?.rooms ?? planningData.terpeca;
   }
 
   function planningRoomById(id) {
-    return [...planningData.terpeca, ...planningData.escaperoomers].find((room) => room.id === id) || null;
+    return allPlanningRooms.find((room) => room.id === id) || null;
   }
 
   function planningRoomState(room) {
@@ -2603,7 +2624,7 @@
     if (GENERIC_PLANNING_TITLE_KEYS.has(compactTitle)) return true;
     if (!title || compactTitle.length < 6) return true;
     const identities = new Set(
-      [...planningData.terpeca, ...planningData.escaperoomers]
+      allPlanningRooms
         .filter((room) => {
           const roomTitle = normalize(room.title);
           return roomTitle === title || planningCompactTitle(room.title) === compactTitle;
@@ -2701,15 +2722,15 @@
     const regions = planningRegionOptions();
     const rooms = filteredPlanningRooms();
     const statusCounts = planningStatusCounts();
-    const sourceLabel = ui.planningSource === "terpeca" ? `TERPECA ${planningData.terpecaYear}` : "EscapeRoomers";
-    const updated = planningData.updatedAt ? formatDate(planningData.updatedAt.slice(0, 10)) : "";
+    const sourceLabel = planningCatalogSources.get(ui.planningSource)?.label ?? planningCatalogSources.get("terpeca").label;
+    const updatedAt = ui.planningSource === "terpeca-2026" ? window.T2E_TERPECA_2026_UPDATED_AT : planningData.updatedAt;
+    const updated = updatedAt ? formatDate(updatedAt.slice(0, 10)) : "";
     return `
       <section class="toolbar planning-toolbar">
         <label>
           <span>Quelle</span>
           <select id="planning-source">
-            ${selectOption("terpeca", `TERPECA ${planningData.terpecaYear} (${planningData.terpeca.length})`, ui.planningSource)}
-            ${selectOption("escaperoomers", `EscapeRoomers (${planningData.escaperoomers.length})`, ui.planningSource)}
+            ${planningSourceOptions(ui.planningSource)}
           </select>
         </label>
         <label>
@@ -3931,7 +3952,7 @@
   }
 
   function renderMapView() {
-    const isPlanningSource = ["terpeca", "escaperoomers"].includes(ui.mapSource);
+    const isPlanningSource = isPlanningCatalogSource(ui.mapSource);
     const requiresRegionSelection = mapRequiresPlanningRegionSelection();
     const planningCounts = isPlanningSource && !requiresRegionSelection
       ? planningStatusCounts(ui.mapSource, ui.mapRegion, ui.mapSearch)
@@ -3951,8 +3972,7 @@
             ${selectOption("played", `Gespielt (${data.played.length})`, ui.mapSource)}
             ${selectOption("wish", `Up Next (${data.wishList.length})`, ui.mapSource)}
             ${selectOption("all", `Alle (${data.played.length + data.wishList.length})`, ui.mapSource)}
-            ${selectOption("terpeca", `TERPECA ${planningData.terpecaYear} (${planningData.terpeca.length})`, ui.mapSource)}
-            ${selectOption("escaperoomers", `EscapeRoomers (${planningData.escaperoomers.length})`, ui.mapSource)}
+            ${planningSourceOptions(ui.mapSource)}
           </select>
         </label>
         <label>
@@ -6341,7 +6361,7 @@
   }
 
   function planningRoomForEntry(entry) {
-    return [...planningData.terpeca, ...planningData.escaperoomers]
+    return allPlanningRooms
       .map((room) => ({ room, match: findPlanningMatch(room, [entry]) }))
       .filter((candidate) => candidate.match)
       .sort((a, b) => sourceOrder(a.room.source) - sourceOrder(b.room.source) || a.room.rank - b.room.rank)[0]?.room || null;
@@ -7824,7 +7844,7 @@
     const lineCandidates = text.split("\n")
       .map((line) => ({ original: clean(line), normalized: normalize(line) }))
       .filter((line) => line.normalized.length >= 4 && line.normalized.length <= 100);
-    const catalog = [...data.wishList, ...data.played, ...planningData.terpeca, ...planningData.escaperoomers];
+    const catalog = [...data.wishList, ...data.played, ...allPlanningRooms];
     let best = null;
 
     catalog.forEach((entry) => {

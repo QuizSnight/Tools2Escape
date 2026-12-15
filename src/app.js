@@ -2789,7 +2789,8 @@
     const statusCounts = planningStatusCounts();
     const sourceLabel = planningCatalogSources.get(ui.planningSource)?.label ?? planningCatalogSources.get("terpeca").label;
     const combined = ui.planningSource === "terpeca-all";
-    const updatedAt = combined || ui.planningSource === "terpeca-2026" ? window.T2E_TERPECA_2026_UPDATED_AT : planningData.updatedAt;
+    const updatedAt = combined || ui.planningSource === "terpeca-2026" ? window.T2E_TERPECA_2026_UPDATED_AT :
+      ui.planningSource === "escaperoomers" ? planningData.escaperoomersUpdatedAt || planningData.updatedAt : planningData.updatedAt;
     const updated = updatedAt ? formatDate(updatedAt.slice(0, 10)) : "";
     return `
       <section class="toolbar planning-toolbar">

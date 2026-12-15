@@ -2702,7 +2702,8 @@
     const rooms = filteredPlanningRooms();
     const statusCounts = planningStatusCounts();
     const sourceLabel = ui.planningSource === "terpeca" ? `TERPECA ${planningData.terpecaYear}` : "EscapeRoomers";
-    const updated = planningData.updatedAt ? formatDate(planningData.updatedAt.slice(0, 10)) : "";
+    const updatedAt = ui.planningSource === "escaperoomers" ? planningData.escaperoomersUpdatedAt || planningData.updatedAt : planningData.updatedAt;
+    const updated = updatedAt ? formatDate(updatedAt.slice(0, 10)) : "";
     return `
       <section class="toolbar planning-toolbar">
         <label>

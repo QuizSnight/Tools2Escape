@@ -508,7 +508,7 @@ window.T2E_PLANNING_DATA = {
       "scare": 2,
       "scareScale": 5,
       "scareLabel": "👻 Spooky",
-      "website": "https://www.pushpushpush.be/rooms/what-kind-of-movies/the-movies-experience/",
+      "website": "https://www.pushpushpush.be/room/the-movies-experience/",
       "detailUrl": "https://terpeca.com/2025/#collapseR23",
       "sourceUrl": "https://terpeca.com/2025/"
     },
@@ -882,7 +882,7 @@ window.T2E_PLANNING_DATA = {
       "scare": 0,
       "scareScale": 5,
       "scareLabel": "☀️ No horror",
-      "website": "https://thexdoor.com/en/the-hairdressing/",
+      "website": "https://thexdoor.com/en/the-hairdresssing/",
       "detailUrl": "https://terpeca.com/2025/#collapseR40",
       "sourceUrl": "https://terpeca.com/2025/"
     },
@@ -2223,7 +2223,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.latelierdesenigmes.fr/en/escape-room/celestia-escape/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-annecy/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-annecy/"
     },
@@ -2242,7 +2242,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.latelierdesenigmes.fr/en/escape-room/mrs-mings-old-shop/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-annecy/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-annecy/"
     },
@@ -2318,7 +2318,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.latelierdesenigmes.fr/en/escape-room/charl-e-mission/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-annecy/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-annecy/"
     },
@@ -2356,7 +2356,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.latelierdesenigmes.fr/en/escape-room/fisherman-treasure/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-annecy/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-annecy/"
     },
@@ -2886,7 +2886,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://www.openthedoor.at/de/spiele/dragon",
+      "website": "https://www.openthedoor.at/de/spiele/columbus",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-austria/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-austria/"
     },
@@ -3000,7 +3000,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://www.openthedoor.at/de/spiele/dragon",
+      "website": "https://www.openthedoor.at/de/spiele/witch-hut",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-austria/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-austria/"
     },
@@ -3095,7 +3095,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://www.openthedoor.at/de/spiele/dragon",
+      "website": "https://www.openthedoor.at/de/spiele/mummified",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-austria/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-austria/"
     },
@@ -4587,7 +4587,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "https://www.degoudenkooi.be/en/escape-rooms/hans-revenge",
+      "website": "https://www.degoudenkooi.be/en/escape-rooms/the-secret-of-saint-rumoldus",
       "detailUrl": "https://escaperoomers.de/reviews/the-secret-of-saint-rumoldus/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-belgium/"
     },
@@ -4663,7 +4663,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://escaperush.com/botanist-manor-escape-game-brussels",
+      "website": "https://escaperush.com/tokyo-lab-escape-game-brussels-2?lang=en",
       "detailUrl": "https://escaperoomers.de/escape-room/tokyo-lab/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-belgium/"
     },
@@ -4967,7 +4967,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.illuminati-escape.com/escaperoom/berlin/en/titanik-2.html",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-berlin/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-berlin/"
     },
@@ -4986,7 +4986,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.illuminati-escape.com/escaperoom/berlin/en/alien-grill.html",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-berlin/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-berlin/"
     },
@@ -5043,7 +5043,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.illuminati-escape.com/escaperoom/berlin/en/jackpot.html",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-berlin/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-berlin/"
     },
@@ -5119,7 +5119,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.illuminati-escape.com/escaperoom/berlin/en/cyber-attack.html",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-berlin/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-berlin/"
     },
@@ -5214,7 +5214,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://mysteria-escape.de/rooms/bermuda-dreieck/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/"
     },
@@ -5233,7 +5233,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "2/10",
       "actors": false,
-      "website": "",
+      "website": "https://mysteria-escape.de/rooms/haunted-hotel/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/"
     },
@@ -5518,7 +5518,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "",
+      "website": "https://mysteria-escape.de/rooms/smart-home-3000/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/"
     },
@@ -6388,7 +6388,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.harz-escape.de/#games",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-central-germany/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-central-germany/"
     },
@@ -6426,7 +6426,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.harz-escape.de/#games",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-central-germany/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-central-germany/"
     },
@@ -6445,7 +6445,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "2/10",
       "actors": false,
-      "website": "",
+      "website": "https://mission-exit.de/john-gacy-die-rache/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-central-germany/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-central-germany/"
     },
@@ -6464,7 +6464,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://mission-exit.de/der-schatz-des-calico-jack/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-central-germany/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-central-germany/"
     },
@@ -6502,7 +6502,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "2/10",
       "actors": false,
-      "website": "",
+      "website": "https://mission-exit.de/john-gacy-das-geheimnis/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-central-germany/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-central-germany/"
     },
@@ -6540,7 +6540,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.harz-escape.de/#games",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-central-germany/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-central-germany/"
     },
@@ -6559,7 +6559,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://mission-exit.de/der-maya-tempel/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-central-germany/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-central-germany/"
     },
@@ -8709,7 +8709,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://skurrilum.de/the-wailing-woman/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hamburg/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hamburg/"
     },
@@ -8747,7 +8747,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "",
+      "website": "https://skurrilum.de/the-zoo-of-death/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hamburg/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hamburg/"
     },
@@ -8842,7 +8842,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://skurrilum.de/guschis-seedy-cellar/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hamburg/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hamburg/"
     },
@@ -8994,7 +8994,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://skurrilum.de/the-phantom-island/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hamburg/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hamburg/"
     },
@@ -9108,7 +9108,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://keytown.de/en/a-christmas-dream/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hesse-palatinate/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hesse-palatinate/"
     },
@@ -9203,7 +9203,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://keytown.de/en/1818-save-the-union/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hesse-palatinate/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hesse-palatinate/"
     },
@@ -9241,7 +9241,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://keytown.de/en/2218-save-the-world/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hesse-palatinate/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hesse-palatinate/"
     },
@@ -9355,7 +9355,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://keytown.de/en/2218-part-2/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hesse-palatinate/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hesse-palatinate/"
     },
@@ -9488,7 +9488,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "",
+      "website": "https://aroom.hu/en/escape-rooms/deadland",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-hungary/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-hungary/"
     },
@@ -9526,7 +9526,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://aroom.hu/en/escape-rooms/house-of-escobar",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-hungary/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-hungary/"
     },
@@ -9564,7 +9564,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://aroom.hu/en/escape-rooms/pirate-ship",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-hungary/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-hungary/"
     },
@@ -9697,7 +9697,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://aroom.hu/en/escape-rooms/metro",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-hungary/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-hungary/"
     },
@@ -9716,7 +9716,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://aroom.hu/en/escape-rooms/ghost-castle",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-hungary/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-hungary/"
     },
@@ -9773,7 +9773,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://aroom.hu/en/escape-rooms/sky-heist",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-hungary/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-hungary/"
     },
@@ -13191,7 +13191,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "6/10",
       "actors": true,
-      "website": "",
+      "website": "https://www.thecodeagency.de/duesseldorf/escape-rooms/horror-missionen/es-ist-zurueck/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-north-rhine-westphalia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-north-rhine-westphalia/"
     },
@@ -13210,7 +13210,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "5/10",
       "actors": true,
-      "website": "",
+      "website": "https://www.timebreak-bonn.de/en/rooms/paranormal",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-north-rhine-westphalia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-north-rhine-westphalia/"
     },
@@ -13305,7 +13305,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.timebreak-bonn.de/en/rooms/yarrums-magische-huette",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-north-rhine-westphalia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-north-rhine-westphalia/"
     },
@@ -13362,7 +13362,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "5/10",
       "actors": true,
-      "website": "",
+      "website": "https://www.thecodeagency.de/duesseldorf/escape-rooms/horror-missionen/poltergeist/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-north-rhine-westphalia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-north-rhine-westphalia/"
     },
@@ -13419,7 +13419,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": true,
-      "website": "",
+      "website": "https://www.thecodeagency.de/duesseldorf/escape-rooms/abenteuer-missionen/zepter-des-lichts/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-north-rhine-westphalia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-north-rhine-westphalia/"
     },

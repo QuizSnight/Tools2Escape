@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import vm from "node:vm";
+import { applyVerifiedCatalogMetadata, readVerifiedCatalogMetadata } from "./verified-catalog-metadata.mjs";
 
 const workspace = process.cwd();
 const outputPath = path.join(workspace, "src", "planning-data.js");
@@ -117,6 +118,7 @@ async function main() {
       a.region.localeCompare(b.region, "en") || a.rank - b.rank || a.title.localeCompare(b.title, "en")),
   };
 
+  applyVerifiedCatalogMetadata(payload, await readVerifiedCatalogMetadata());
   await fs.writeFile(outputPath, "window.T2E_PLANNING_DATA = " + JSON.stringify(payload, null, 2) + ";\n");
   console.log(JSON.stringify({
     output: outputPath,

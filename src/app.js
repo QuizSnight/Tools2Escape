@@ -749,6 +749,7 @@
         title: clean(room.title),
         provider: clean(room.provider),
         city: clean(room.city),
+        ...normalizeRoomMetadata(room),
         scare: numberOrNull(room.scare),
         difficulty: numberOrNull(room.difficulty),
         ratings,
@@ -769,7 +770,8 @@
       provider: clean(entry.provider),
       country: clean(entry.country),
       city: clean(entry.city),
-      link: clean(entry.link),
+      link: "",
+      ...normalizeRoomMetadata(entry),
       notes: clean(entry.notes),
       pricePerPerson: numberOrNull(entry.pricePerPerson) ?? priceFromText(entry.notes),
       availableSlots: normalizeTimeSlots(entry.availableSlots),
@@ -1473,6 +1475,31 @@
     if (!text || text === "-") return null;
     const parsed = Number(text);
     return Number.isFinite(parsed) ? parsed : null;
+  }
+
+  function roomDuration(value) {
+    const duration = numberOrNull(value);
+    return Number.isSafeInteger(duration) && duration > 0 ? duration : null;
+  }
+
+  function roomWebsiteUrl(value) {
+    const text = typeof value === "string" ? value.trim() : "";
+    if (!/^https?:\/\//i.test(text) || /[\s\u0000-\u001f\u007f\\]/u.test(text)) return "";
+    try {
+      const url = new URL(text);
+      if (!["http:", "https:"].includes(url.protocol) || !url.hostname || url.username || url.password) return "";
+      return text;
+    } catch {
+      return "";
+    }
+  }
+
+  function normalizeRoomMetadata(entry) {
+    // Omission is different from explicitly clearing metadata during a merge with older records.
+    const metadata = {};
+    if (Object.prototype.hasOwnProperty.call(entry, "link")) metadata.link = roomWebsiteUrl(entry.link);
+    if (Object.prototype.hasOwnProperty.call(entry, "duration")) metadata.duration = roomDuration(entry.duration);
+    return metadata;
   }
 
   function normalizeTimeSlots(value) {
@@ -2404,6 +2431,18 @@
     `;
   }
 
+  function roomDurationText(entry) {
+    const duration = roomDuration(entry.duration);
+    return duration === null ? "Spieldauer offen" : `Spieldauer: ${formatDurationLabel(duration)}`;
+  }
+
+  function renderRoomWebsite(entry, className = "") {
+    const link = roomWebsiteUrl(entry.link);
+    return link
+      ? `<a${className ? ' class="' + escapeHtml(className) + '"' : ""} href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">Website öffnen</a>`
+      : "";
+  }
+
   function renderRoomCard(room) {
     const score = averageFor(room);
     const memberScores = alphabeticalMembers().map((member) => {
@@ -2427,10 +2466,12 @@
           <span>Difficulty <strong>${formatScore(room.difficulty)}/5</strong></span>
           <span>Horror <strong>${formatScore(room.scare)}/5</strong></span>
           ${room.date ? `<span>${escapeHtml(formatDate(room.date))}</span>` : ""}
+          <span>${escapeHtml(roomDurationText(room))}</span>
         </div>
         <div class="rating-row">${memberScores}</div>
         ${tags ? `<div class="tag-row">${tags}</div>` : ""}
         ${room.notes ? `<p class="note">${escapeHtml(room.notes)}</p>` : ""}
+        ${renderRoomWebsite(room, "external-link")}
         <div class="card-actions">
           <button type="button" data-edit-room="${escapeHtml(room.id)}">Bearbeiten</button>
           <button type="button" data-delete-room="${escapeHtml(room.id)}">Entfernen</button>
@@ -2468,6 +2509,11 @@
     `;
   }
 
+  function wishNotesHaveDuration(notes) {
+    // Older ranking imports already showed a minute value in the notes.
+    return /\b\d+(?:[.,]\d+)?\s*(?:min(?:s|uten?|utes?)?|h|hrs?|std|stunden?|hours?|heures?)\b/iu.test(notes || "");
+  }
+
   function renderWishCard(entry) {
     return `
       <article class="wish-card ${bulkPlanningActive("upnext") ? "is-selectable" : ""}">
@@ -2476,8 +2522,9 @@
           <h2>${escapeHtml(entry.title || "Ohne Titel")}</h2>
           <p>${escapeHtml([entry.provider, entry.city, entry.country].filter(Boolean).join(" · "))}</p>
         </div>
+        ${wishNotesHaveDuration(entry.notes) ? "" : `<div class="mini-metrics"><span>${escapeHtml(roomDurationText(entry))}</span></div>`}
         ${entry.notes ? `<p class="note">${escapeHtml(entry.notes)}</p>` : ""}
-        ${entry.link ? `<a class="external-link" href="${escapeHtml(entry.link)}" target="_blank" rel="noreferrer">Website öffnen</a>` : ""}
+        ${renderRoomWebsite(entry, "external-link")}
         <div class="card-actions">
           <button type="button" data-move-wish="${escapeHtml(entry.id)}">Als gespielt</button>
           ${data.trips.length ? `<button type="button" data-plan-wish="${escapeHtml(entry.id)}">Planen</button>` : ""}
@@ -3151,7 +3198,7 @@
             ${timeSlotOptions(item.time, "Uhrzeit")}
           </select>
           <label class="duration-inline">
-            <input aria-label="Dauer" type="number" min="15" step="5" inputmode="numeric" placeholder="Dauer" value="${escapeHtml(item.duration || "")}" data-trip-plan-field="duration" data-trip-id="${escapeHtml(trip.id)}" data-plan-id="${escapeHtml(item.id)}">
+            <input aria-label="Dauer" type="number" min="15" step="1" inputmode="numeric" placeholder="Dauer" value="${escapeHtml(item.duration || "")}" data-trip-plan-field="duration" data-trip-id="${escapeHtml(trip.id)}" data-plan-id="${escapeHtml(item.id)}">
             <span>${item.duration ? "Min." : ""}</span>
           </label>
         </div>
@@ -4026,15 +4073,20 @@
       return `
         <div class="map-room ${bulkPlanningActive("map") ? "is-selectable" : ""}">
           ${renderBulkPlanCheckbox("map", "upnext", room.id, room.title)}
-          <div>${escapeHtml(room.title)}<small>${escapeHtml([room.provider, room.city, room.country].filter(Boolean).join(" · "))}</small></div>
+          <div>${escapeHtml(room.title)}<small>${escapeHtml([room.provider, room.city, room.country, roomDurationText(room)].filter(Boolean).join(" · "))}</small></div>
           <div>
-            ${room.link ? `<a href="${escapeHtml(room.link)}" target="_blank" rel="noreferrer">Link</a>` : ""}
+            ${renderRoomWebsite(room)}
             ${data.trips.length ? `<button type="button" data-plan-wish="${escapeHtml(room.id)}">Planen</button>` : ""}
           </div>
         </div>
       `;
     }
-    if (item.type !== "catalog") return `<small>${escapeHtml(room.title)}${room.provider ? ` · ${escapeHtml(room.provider)}` : ""}</small>`;
+    if (item.type !== "catalog") return `
+      <div class="map-room">
+        <div>${escapeHtml(room.title)}<small>${escapeHtml([room.provider, roomDurationText(room)].filter(Boolean).join(" · "))}</small></div>
+        <div>${renderRoomWebsite(room)}</div>
+      </div>
+    `;
     const state = planningRoomState(room);
     return `
       <div class="map-room ${bulkPlanningActive("map") ? "is-selectable" : ""}">
@@ -4759,6 +4811,8 @@
               ${field("provider", "Anbieter", room.provider, "text", false)}
               ${field("city", "Ort", room.city, "text", false)}
               ${field("date", "Datum", room.date, "date", false)}
+              ${field("link", "Website", roomWebsiteUrl(room.link), "url")}
+              ${field("duration", "Spieldauer (Minuten)", roomDuration(room.duration) ?? "", "number", false, "1", "", "1")}
               ${scoreControl("difficulty", "Difficulty", room.difficulty, [1, 2, 3, 4, 5])}
               ${scoreControl("scare", "Horror", room.scare, [0, 1, 2, 3, 4, 5])}
             </div>
@@ -4799,10 +4853,11 @@
               ${field("country", "Land", entry.country, "text", false)}
               ${field("city", "Ort", entry.city, "text", false)}
               ${field("pricePerPerson", "Preis p.P. bei 5", entry.pricePerPerson ?? "", "number", false, "0", "", "0.01")}
+              ${field("duration", "Spieldauer (Minuten)", roomDuration(entry.duration) ?? "", "number", false, "1", "", "1")}
             </div>
             <label class="full-field">
-              <span>Link</span>
-              <input name="link" type="url" value="${escapeHtml(entry.link || "")}">
+              <span>Website</span>
+              <input name="link" type="url" value="${escapeHtml(roomWebsiteUrl(entry.link))}">
             </label>
             <label class="full-field">
               <span>Anmerkungen</span>
@@ -5143,7 +5198,7 @@
     return `
       <label data-trip-item-field="duration" ${hidden ? "hidden" : ""}>
         <span data-trip-item-label>Dauer (Minuten)</span>
-        <input name="duration" type="number" min="5" max="360" step="5" value="${escapeHtml(value || "")}" ${hidden ? "disabled" : ""}>
+        <input name="duration" type="number" min="5" max="360" step="1" value="${escapeHtml(value || "")}" ${hidden ? "disabled" : ""}>
       </label>
     `;
   }
@@ -5743,6 +5798,7 @@
     app.querySelectorAll("[data-move-wish]").forEach((button) => {
       button.addEventListener("click", () => {
         const entry = data.wishList.find((item) => item.id === button.dataset.moveWish);
+        if (!entry) return;
         ui.modal = {
           type: "room",
           wishId: entry.id,
@@ -5750,6 +5806,8 @@
             title: entry.title,
             provider: entry.provider,
             city: entry.city,
+            link: roomWebsiteUrl(entry.link),
+            duration: roomDuration(entry.duration),
             scare: 0,
             difficulty: 1,
             ratings: {},
@@ -5912,6 +5970,11 @@
 
     const wishForm = app.querySelector("#wish-form");
     if (wishForm) wishForm.addEventListener("submit", saveWishFromForm);
+    [roomForm, wishForm].filter(Boolean).forEach((form) => {
+      form.elements.namedItem("link")?.addEventListener("input", (event) => {
+        event.currentTarget.setCustomValidity("");
+      });
+    });
 
     const planningTripForm = app.querySelector("#planning-trip-form");
     if (planningTripForm) planningTripForm.addEventListener("submit", openPlanningRoomForTrip);
@@ -6089,24 +6152,31 @@
     return !valueChangedFromBase(submitted, originalValue);
   }
 
-  function roomTextFromForm(form, field, originalRoom, existingRoom) {
-    const submitted = clean(form.get(field));
-    const originalValue = clean(originalRoom?.[field]);
-    const existingValue = clean(existingRoom?.[field]);
+  function roomFieldFromForm(form, field, originalRoom, existingRoom, normalizeValue) {
+    const submitted = normalizeValue(form.get(field));
+    const originalValue = normalizeValue(originalRoom?.[field]);
+    const existingValue = normalizeValue(existingRoom?.[field]);
     if (existingRoom && unchangedFormValue(submitted, originalValue) && valueChangedFromBase(existingValue, originalValue)) {
       return existingValue;
     }
     return submitted;
   }
 
+  function roomTextFromForm(form, field, originalRoom, existingRoom) {
+    return roomFieldFromForm(form, field, originalRoom, existingRoom, clean);
+  }
+
   function roomNumberFromForm(form, field, originalRoom, existingRoom) {
-    const submitted = numberOrNull(form.get(field));
-    const originalValue = numberOrNull(originalRoom?.[field]);
-    const existingValue = numberOrNull(existingRoom?.[field]);
-    if (existingRoom && unchangedFormValue(submitted, originalValue) && valueChangedFromBase(existingValue, originalValue)) {
-      return existingValue;
-    }
-    return submitted;
+    return roomFieldFromForm(form, field, originalRoom, existingRoom, numberOrNull);
+  }
+
+  function validateRoomWebsite(formElement) {
+    const input = formElement.elements.namedItem("link");
+    const link = String(input?.value || "").trim();
+    if (!link || roomWebsiteUrl(link)) return true;
+    input.setCustomValidity("Bitte eine gültige Website mit http:// oder https:// eingeben.");
+    formElement.reportValidity();
+    return false;
   }
 
   function roomTagsFromForm(form, originalRoom, existingRoom) {
@@ -6140,6 +6210,7 @@
 
   function saveRoomFromForm(event) {
     event.preventDefault();
+    if (!validateRoomWebsite(event.currentTarget)) return;
     const form = new FormData(event.currentTarget);
     const id = clean(form.get("id")) || makeId("room");
     const existing = data.played.find((room) => room.id === id);
@@ -6163,6 +6234,8 @@
       provider: roomTextFromForm(form, "provider", originalRoom, existing),
       city,
       date: roomTextFromForm(form, "date", originalRoom, existing),
+      link: roomFieldFromForm(form, "link", originalRoom, existing, roomWebsiteUrl),
+      duration: roomFieldFromForm(form, "duration", originalRoom, existing, roomDuration),
       difficulty: roomNumberFromForm(form, "difficulty", originalRoom, existing),
       scare: roomNumberFromForm(form, "scare", originalRoom, existing),
       ratings,
@@ -6204,23 +6277,29 @@
 
   function saveWishFromForm(event) {
     event.preventDefault();
+    if (!validateRoomWebsite(event.currentTarget)) return;
     const form = new FormData(event.currentTarget);
     const id = clean(form.get("id")) || makeId("wish");
+    const existing = data.wishList.find((item) => item.id === id);
+    const originalEntry = ui.modal?.type === "wish" && ui.modal.entry?.id === id
+      ? ui.modal.entry
+      : existing || {};
     const entry = {
+      ...(existing || {}),
       id,
       title: clean(form.get("title")),
       provider: clean(form.get("provider")),
       country: clean(form.get("country")),
       city: clean(form.get("city")),
-      link: clean(form.get("link")),
+      link: roomFieldFromForm(form, "link", originalEntry, existing, roomWebsiteUrl),
+      duration: roomFieldFromForm(form, "duration", originalEntry, existing, roomDuration),
       pricePerPerson: numberOrNull(form.get("pricePerPerson")),
-      availableSlots: [],
+      availableSlots: existing?.availableSlots || [],
       notes: clean(form.get("notes")),
-      status: "interessant",
-      priority: "normal",
+      status: existing?.status || "interessant",
+      priority: existing?.priority || "normal",
     };
-    const exists = data.wishList.some((item) => item.id === id);
-    data.wishList = exists
+    data.wishList = existing
       ? data.wishList.map((item) => (item.id === id ? entry : item))
       : [entry, ...data.wishList];
     saveData();
@@ -6262,9 +6341,10 @@
       provider: room.provider,
       country: germanCountry(room.country),
       city: room.city || room.region,
-      link: room.website || room.detailUrl || planningRoomSearchUrl(room),
+      link: roomWebsiteUrl(room.website),
+      duration: roomDuration(room.duration),
       pricePerPerson: numberOrNull(room.pricePerPerson) ?? priceFromText(room.notes),
-      notes: `${sourceLabel} · Platz ${room.rank}${room.duration ? ` · ${room.duration} Min.` : ""}${typeof room.scare === "number" ? ` · Horror ${formatScore(room.scare)}/${room.scareScale || 5}` : ""}`,
+      notes: `${sourceLabel} · Platz ${room.rank}${typeof room.scare === "number" ? ` · Horror ${formatScore(room.scare)}/${room.scareScale || 5}` : ""}`,
       status: "interessant",
       priority: "normal",
     }, ...data.wishList];
@@ -6353,7 +6433,8 @@
   }
 
   function durationForWish(wish) {
-    return durationFromText([wish.notes, wish.title].filter(Boolean).join(" "));
+    // Older entries can still use the existing trip-planning fallback; cards only show stored gameplay.
+    return roomDuration(wish.duration) ?? durationFromText([wish.notes, wish.title].filter(Boolean).join(" "));
   }
 
   function durationFromText(value) {

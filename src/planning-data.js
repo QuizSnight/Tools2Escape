@@ -1234,7 +1234,7 @@ window.T2E_PLANNING_DATA = {
       "scare": 3,
       "scareScale": 5,
       "scareLabel": "😱 Actively scary",
-      "website": "https://www.horrorproductions.gr/en",
+      "website": "https://horrorproductions.gr/home-en/",
       "detailUrl": "https://terpeca.com/2025/#collapseR56",
       "sourceUrl": "https://terpeca.com/2025/"
     },
@@ -1322,7 +1322,7 @@ window.T2E_PLANNING_DATA = {
       "scare": 3,
       "scareScale": 5,
       "scareLabel": "😱 Actively scary",
-      "website": "https://www.escape-stories.de/horror-escape-rooms/asylum-of-fear/?lang=en",
+      "website": "https://www.escape-stories.de/gruselige-horror-escape-rooms/asylum-of-fear/",
       "detailUrl": "https://terpeca.com/2025/#collapseR60",
       "sourceUrl": "https://terpeca.com/2025/"
     },
@@ -2473,7 +2473,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "7/10",
       "actors": true,
-      "website": "https://www.horrorproductions.gr/en",
+      "website": "https://horrorproductions.gr/home-en/",
       "detailUrl": "https://escaperoomers.de/escape-room/maestro/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/greece/ranked-playlist-athens/"
     },
@@ -2747,7 +2747,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "7/10",
       "actors": true,
-      "website": "https://www.horrorproductions.gr/en",
+      "website": "https://horrorproductions.gr/home-en/",
       "detailUrl": "https://escaperoomers.de/escape-room/the-ghost-writer/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/greece/ranked-playlist-athens/"
     },
@@ -3171,7 +3171,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://www.time-busters.at/",
+      "website": "https://www.time-busters.at/mission/western-jailbreak/",
       "detailUrl": "https://escaperoomers.de/escape-room/western-jailbreak/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-austria/"
     },
@@ -4113,7 +4113,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "5/10",
       "actors": true,
-      "website": "https://cine-room.de/",
+      "website": "https://cine-room.de/the-kramer-accident",
       "detailUrl": "https://escaperoomers.de/escape-room/the-kramer-accident/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-bavaria/"
     },
@@ -4192,7 +4192,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "7/10",
       "actors": true,
-      "website": "https://cine-room.de/",
+      "website": "https://cine-room.de/school-of-the-burning-souls",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-bavaria/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-bavaria/"
     },
@@ -4211,7 +4211,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://cine-room.de/",
+      "website": "https://cine-room.de/alice-im-wunderland",
       "detailUrl": "https://escaperoomers.de/escape-room/alice-im-wunderland/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-bavaria/"
     },
@@ -4701,7 +4701,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "3/10",
       "actors": true,
-      "website": "https://thestart.be/",
+      "website": "https://thestart.be/chernobyl/",
       "detailUrl": "https://escaperoomers.de/escape-room/chernobyl/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-belgium/"
     },
@@ -4739,7 +4739,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "3/10",
       "actors": true,
-      "website": "https://thestart.be/",
+      "website": "https://thestart.be/harbor/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-belgium/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-belgium/"
     },
@@ -4834,7 +4834,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://www.miraculum-escape.de/",
+      "website": "https://www.miraculum-escape.de/the-golden-phoenix/",
       "detailUrl": "https://escaperoomers.de/escape-room/der-goldene-phoenix/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-berlin/"
     },
@@ -4872,7 +4872,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": true,
-      "website": "https://www.miraculum-escape.de/",
+      "website": "https://www.miraculum-escape.de/koenig-der-traeume/",
       "detailUrl": "https://escaperoomers.de/escape-room/der-konig-der-traume/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-berlin/"
     },
@@ -4948,7 +4948,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "https://www.miraculum-escape.de/",
+      "website": "https://www.miraculum-escape.de/frankenstein/",
       "detailUrl": "https://escaperoomers.de/escape-room/frankenstein/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-berlin/"
     },
@@ -5176,7 +5176,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.hidden.games/escape-room-braunschweig/abenteuer/#raum-elixier",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/"
     },
@@ -5271,7 +5271,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.hidden.games/escape-room-braunschweig/abenteuer/#raum-hexenjaeger",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/"
     },
@@ -5290,7 +5290,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.hidden.games/escape-room-braunschweig/abenteuer/#raum-hexenmeister",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/"
     },
@@ -5309,7 +5309,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://room-escape-goettingen.de/",
+      "website": "https://room-escape-goettingen.de/boogie-bungalow/",
       "detailUrl": "https://escaperoomers.de/escape-room/boogie-bungalow/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/"
     },
@@ -5366,7 +5366,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.hidden.games/escape-room-braunschweig/abenteuer/#raum-dublin",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/"
     },
@@ -5480,7 +5480,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://room-escape-goettingen.de/",
+      "website": "https://room-escape-goettingen.de/zellenblock-c/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/"
     },
@@ -5499,7 +5499,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "4/10",
       "actors": true,
-      "website": "",
+      "website": "https://www.hidden.games/escape-room-braunschweig/abenteuer/#raum-morrah",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-lower-saxony/"
     },
@@ -5632,7 +5632,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://www.endorphingames.bg/en",
+      "website": "https://endorphingames.bg/bg/prices",
       "detailUrl": "https://escaperoomers.de/escape-room/blue-lab/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-bulgaria/"
     },
@@ -6122,7 +6122,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://cryptoescape.com/",
+      "website": "https://cryptoescape.com/the-sorcerers-secret",
       "detailUrl": "https://escaperoomers.de/escape-room/the-sorcerers-secret/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-canada/"
     },
@@ -6160,7 +6160,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://cryptoescape.com/",
+      "website": "https://cryptoescape.com/lostshipwreck",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-canada/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-canada/"
     },
@@ -6274,7 +6274,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://cryptoescape.com/",
+      "website": "https://cryptoescape.com/belowzero",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-canada/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-canada/"
     },
@@ -6706,11 +6706,11 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 90,
+      "scare": 8,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
+      "scareLabel": "8/10",
+      "actors": true,
       "website": "",
       "detailUrl": "https://escaperoomers.de/escape-room/unnamable/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
@@ -6725,11 +6725,11 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 90,
+      "scare": 8,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
+      "scareLabel": "8/10",
+      "actors": true,
       "website": "",
       "detailUrl": "https://escaperoomers.de/escape-room/corrupt-muse/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
@@ -6744,11 +6744,11 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 90,
+      "scare": 8,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
+      "scareLabel": "8/10",
+      "actors": true,
       "website": "",
       "detailUrl": "https://escaperoomers.de/escape-room/tai-sue/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
@@ -6763,12 +6763,12 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": 2,
+      "duration": 75,
+      "scare": 6,
       "scareScale": 10,
-      "scareLabel": "2/10",
-      "actors": false,
-      "website": "",
+      "scareLabel": "6/10",
+      "actors": true,
+      "website": "https://umeplaybooking.com/product/insane-2/",
       "detailUrl": "https://escaperoomers.de/escape-room/insane-2/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
     },
@@ -6782,11 +6782,11 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 80,
+      "scare": 8,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
+      "scareLabel": "8/10",
+      "actors": true,
       "website": "",
       "detailUrl": "https://escaperoomers.de/escape-room/dolls-house/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
@@ -6801,11 +6801,11 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 65,
+      "scare": 1,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
+      "scareLabel": "1/10",
+      "actors": true,
       "website": "",
       "detailUrl": "https://escaperoomers.de/escape-room/soul-house/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
@@ -6820,11 +6820,11 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 90,
+      "scare": 8,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
+      "scareLabel": "8/10",
+      "actors": true,
       "website": "",
       "detailUrl": "https://escaperoomers.de/escape-room/dream/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
@@ -6839,12 +6839,12 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 75,
+      "scare": 7,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
-      "website": "",
+      "scareLabel": "7/10",
+      "actors": true,
+      "website": "https://umeplaybooking.com/product/reviver/",
       "detailUrl": "https://escaperoomers.de/escape-room/reviver/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
     },
@@ -6858,11 +6858,11 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 120,
+      "scare": 0,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
+      "scareLabel": "0/10",
+      "actors": true,
       "website": "",
       "detailUrl": "https://escaperoomers.de/escape-room/cindy-died-9-times/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
@@ -6877,12 +6877,12 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 75,
+      "scare": 4,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
-      "website": "",
+      "scareLabel": "4/10",
+      "actors": true,
+      "website": "https://umeplaybooking.com/product/haven/",
       "detailUrl": "https://escaperoomers.de/escape-room/haven/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
     },
@@ -6896,11 +6896,11 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 90,
+      "scare": 4,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
+      "scareLabel": "4/10",
+      "actors": true,
       "website": "",
       "detailUrl": "https://escaperoomers.de/escape-room/bad-machine/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
@@ -6915,11 +6915,11 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 80,
+      "scare": 8,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
+      "scareLabel": "8/10",
+      "actors": true,
       "website": "",
       "detailUrl": "https://escaperoomers.de/escape-room/lily/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
@@ -6934,11 +6934,11 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 100,
+      "scare": 7,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
+      "scareLabel": "7/10",
+      "actors": true,
       "website": "",
       "detailUrl": "https://escaperoomers.de/escape-room/witch-house/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
@@ -6953,11 +6953,11 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 80,
+      "scare": 7,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
+      "scareLabel": "7/10",
+      "actors": true,
       "website": "",
       "detailUrl": "https://escaperoomers.de/escape-room/cosy-nest/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
@@ -6972,12 +6972,12 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 75,
+      "scare": 5,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
-      "website": "",
+      "scareLabel": "5/10",
+      "actors": true,
+      "website": "https://umeplaybooking.com/product/insane/",
       "detailUrl": "https://escaperoomers.de/escape-room/insane/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
     },
@@ -6991,12 +6991,12 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 75,
+      "scare": 4,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
-      "website": "",
+      "scareLabel": "4/10",
+      "actors": true,
+      "website": "https://umeplaybooking.com/product/gateman/",
       "detailUrl": "https://escaperoomers.de/escape-room/gateman/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
     },
@@ -7010,11 +7010,11 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 100,
+      "scare": 6,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
+      "scareLabel": "6/10",
+      "actors": true,
       "website": "",
       "detailUrl": "https://escaperoomers.de/escape-room/noah-powers-awakening/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
@@ -7029,12 +7029,12 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 75,
+      "scare": 5,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
-      "website": "",
+      "scareLabel": "5/10",
+      "actors": true,
+      "website": "https://umeplaybooking.com/product/enola/",
       "detailUrl": "https://escaperoomers.de/escape-room/enola/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
     },
@@ -7048,11 +7048,11 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 80,
+      "scare": 5,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
+      "scareLabel": "5/10",
+      "actors": true,
       "website": "",
       "detailUrl": "https://escaperoomers.de/escape-room/pilgrimage/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
@@ -7067,12 +7067,12 @@ window.T2E_PLANNING_DATA = {
       "country": "China",
       "region": "China",
       "coords": null,
-      "duration": null,
-      "scare": null,
+      "duration": 75,
+      "scare": 5,
       "scareScale": 10,
-      "scareLabel": "",
-      "actors": false,
-      "website": "",
+      "scareLabel": "5/10",
+      "actors": true,
+      "website": "https://umeplaybooking.com/product/abeille/",
       "detailUrl": "https://escaperoomers.de/escape-room/abeille/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-china/"
     },
@@ -7265,7 +7265,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://enigmarium.hr/en/the-mysterious-case-of-the-zagreb-witch/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-croatia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-croatia/"
     },
@@ -7322,7 +7322,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://enigmarium.hr/en/femme-fatale/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-croatia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-croatia/"
     },
@@ -7569,7 +7569,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://thechamber.cz/en/",
+      "website": "https://thechamber.cz/wonderland-2/",
       "detailUrl": "https://escaperoomers.de/reviews/wonderland-2/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-czech-republic/"
     },
@@ -7607,7 +7607,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://thechamber.cz/en/",
+      "website": "https://thechamber.cz/opus-magnum-2/",
       "detailUrl": "https://escaperoomers.de/escape-room/opus-magnum/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-czech-republic/"
     },
@@ -7797,7 +7797,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://ingame.ee/en/quest/mummy/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-estonia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-estonia/"
     },
@@ -7854,7 +7854,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://ingame.ee/en/quest/indiana-jones-and-the-lost-temple/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-estonia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-estonia/"
     },
@@ -7911,7 +7911,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://ingame.ee/en/quest/casino-heist/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-estonia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-estonia/"
     },
@@ -7968,7 +7968,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://ingame.ee/en/quest/harry-and-the-last-horcrux/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-estonia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-estonia/"
     },
@@ -8006,7 +8006,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://ingame.ee/en/quest/da-vinci-mystery/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-estonia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-estonia/"
     },
@@ -8082,7 +8082,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.escapeporvoo.fi/en/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-finland/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-finland/"
     },
@@ -8101,7 +8101,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.escapeporvoo.fi/bermuda-pakohuone-porvoossa-escape-porvoo/",
       "detailUrl": "https://escaperoomers.de/escape-room/bermuda/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-finland/"
     },
@@ -8367,7 +8367,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.escapeporvoo.fi/en/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-finland/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-finland/"
     },
@@ -8424,7 +8424,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://13thgateescape.com/",
+      "website": "https://13thgateescape.com/index.php/cutthroat-cavern/",
       "detailUrl": "https://escaperoomers.de/escape-room/cutthroat-cavern/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/usa/ranked-playlist-golf-south-tx-la/"
     },
@@ -8443,7 +8443,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://13thgateescape.com/",
+      "website": "https://13thgateescape.com/index.php/tomb-of-anubis/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/usa/ranked-playlist-golf-south-tx-la/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/usa/ranked-playlist-golf-south-tx-la/"
     },
@@ -8519,7 +8519,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://13thgateescape.com/",
+      "website": "https://13thgateescape.com/index.php/the-disappearance-of-flight-13/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/usa/ranked-playlist-golf-south-tx-la/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/usa/ranked-playlist-golf-south-tx-la/"
     },
@@ -8633,7 +8633,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "https://13thgateescape.com/",
+      "website": "https://13thgateescape.com/index.php/agent-13/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/usa/ranked-playlist-golf-south-tx-la/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/usa/ranked-playlist-golf-south-tx-la/"
     },
@@ -8652,7 +8652,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "https://13thgateescape.com/",
+      "website": "https://13thgateescape.com/index.php/the-collector/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/usa/ranked-playlist-golf-south-tx-la/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/usa/ranked-playlist-golf-south-tx-la/"
     },
@@ -8785,7 +8785,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.hidden.games/escape-room-hamburg/en/escape-rooms-on-ships/#das-verbotene-spiel",
       "detailUrl": "https://escaperoomers.de/escape-room/the-forbidden-game/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-hamburg/"
     },
@@ -9640,7 +9640,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://escaperoom.hu/",
+      "website": "https://escaperoom.hu/szabaduloszobak/santa-muerte/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-hungary/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-hungary/"
     },
@@ -9830,7 +9830,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "5/10",
       "actors": true,
-      "website": "https://www.forbiddenquest.com/",
+      "website": "https://www.forbiddenquest.com/pages/time-to-float-coming-september-2023",
       "detailUrl": "https://escaperoomers.de/escape-room/time-to-float/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/"
     },
@@ -9887,7 +9887,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "3/10",
       "actors": true,
-      "website": "https://www.forbiddenquest.com/",
+      "website": "https://www.forbiddenquest.com/pages/dream-house",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/"
     },
@@ -9925,7 +9925,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://incognitoescaperoom.ie/room/prohibition",
       "detailUrl": "https://escaperoomers.de/escape-room/prohibition/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/"
     },
@@ -9944,7 +9944,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": true,
-      "website": "",
+      "website": "https://timescapegames.com/casino-heist-the-big-gamble/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/"
     },
@@ -9963,7 +9963,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://timescapegames.com/spellbound-wizard-escape-room/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/"
     },
@@ -10020,7 +10020,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": true,
-      "website": "https://hamburg.teambreakout.de/escape-room/escape-room-hamburg/",
+      "website": "https://incognitoescaperoom.ie/room/cabin-in-the-woods",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/"
     },
@@ -10039,7 +10039,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://timescapegames.com/jack-the-ripper-escape-room/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/"
     },
@@ -10077,7 +10077,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://timescapegames.com/titanic-escape-room/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/"
     },
@@ -10096,7 +10096,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": true,
-      "website": "",
+      "website": "https://timescapegames.com/haunted-mansion-escape-room/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-island-of-ireland/"
     },
@@ -10498,7 +10498,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.hyper-active.com/activities/escape",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/"
     },
@@ -10517,7 +10517,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "2/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.hyper-active.com/activities/escape",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/"
     },
@@ -10536,7 +10536,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "https://www.darkpark.com/",
+      "website": "https://www.hyper-active.com/activities/escape",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/"
     },
@@ -10555,7 +10555,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.hyper-active.com/activities/escape",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/"
     },
@@ -10574,7 +10574,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "2/10",
       "actors": true,
-      "website": "",
+      "website": "https://www.hyper-active.com/activities/escape",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/"
     },
@@ -10593,7 +10593,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.hyper-active.com/activities/escape",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/"
     },
@@ -10612,7 +10612,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.hyper-active.com/activities/escape",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/"
     },
@@ -10631,7 +10631,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.hyper-active.com/activities/escape",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/"
     },
@@ -10650,7 +10650,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "2/10",
       "actors": true,
-      "website": "",
+      "website": "https://www.hyper-active.com/activities/escape",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/"
     },
@@ -10669,7 +10669,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.hyper-active.com/activities/escape",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-kosovo/"
     },
@@ -10707,7 +10707,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://escape.lv/en/room/nelegalais-kazino/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-latvia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-latvia/"
     },
@@ -10783,7 +10783,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "",
+      "website": "https://escape.lv/en/room/maniaks/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-latvia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-latvia/"
     },
@@ -10821,7 +10821,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "",
+      "website": "https://escape.lv/en/room/zagis/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-latvia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-latvia/"
     },
@@ -10840,7 +10840,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://escape.lv/en/room/lopkautuve/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-latvia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-latvia/"
     },
@@ -10878,7 +10878,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://escape.lv/en/room/dzivoklis-nr13/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-latvia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-latvia/"
     },
@@ -10973,7 +10973,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://escape.lv/en/room/karibu-juras-pirati/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-latvia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-latvia/"
     },
@@ -11030,7 +11030,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://escape.lv/en/room/titaniks/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-latvia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-latvia/"
     },
@@ -11473,7 +11473,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "6/10",
       "actors": true,
-      "website": "https://paradisoescaperoom.es/",
+      "website": "https://paradisoescaperoom.es/proyecto-dcrisis",
       "detailUrl": "https://escaperoomers.de/escape-room/proyecto-dcrisis/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/spain/ranked-playlist-madrid/"
     },
@@ -11492,7 +11492,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "7/10",
       "actors": true,
-      "website": "https://blacklakeescaperoom.es/",
+      "website": "https://blacklakeescaperoom.es/experiencias/la-novia/",
       "detailUrl": "https://escaperoomers.de/escape-room/la-novia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/spain/ranked-playlist-madrid/"
     },
@@ -11682,7 +11682,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "5/10",
       "actors": true,
-      "website": "https://www.frikiescaperoom.com/",
+      "website": "https://www.frikiescaperoom.com/punalada/",
       "detailUrl": "https://escaperoomers.de/escape-room/punalada/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/spain/ranked-playlist-madrid/"
     },
@@ -11777,7 +11777,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "5/10",
       "actors": true,
-      "website": "https://www.madridterror.com/",
+      "website": "https://www.madridterror.com/horror-club/",
       "detailUrl": "https://escaperoomers.de/escape-room/horror-club/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/spain/ranked-playlist-madrid/"
     },
@@ -11875,7 +11875,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://trapmilano.it/en/ministry-of-magic-escape-room/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/italy/ranked-playlist-milan/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/italy/ranked-playlist-milan/"
     },
@@ -11913,7 +11913,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://trapmilano.it/en/fire-and-ice/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/italy/ranked-playlist-milan/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/italy/ranked-playlist-milan/"
     },
@@ -11932,7 +11932,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://trapmilano.it/en/pirate-cave/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/italy/ranked-playlist-milan/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/italy/ranked-playlist-milan/"
     },
@@ -12008,7 +12008,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://trapmilano.it/en/maya-temple/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/italy/ranked-playlist-milan/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/italy/ranked-playlist-milan/"
     },
@@ -12027,7 +12027,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://trapmilano.it/en/cabin-in-the-forest/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/italy/ranked-playlist-milan/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/italy/ranked-playlist-milan/"
     },
@@ -12046,7 +12046,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "2/10",
       "actors": false,
-      "website": "",
+      "website": "https://trapmilano.it/en/midnight-game-escape-room/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/italy/ranked-playlist-milan/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/italy/ranked-playlist-milan/"
     },
@@ -12122,7 +12122,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://trapmilano.it/en/the-tomb/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/italy/ranked-playlist-milan/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/italy/ranked-playlist-milan/"
     },
@@ -12179,7 +12179,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://missionexit.com/salle/le-butin/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-montpellier/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-montpellier/"
     },
@@ -12198,7 +12198,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://missionexit.com/salle/les-derniers-aventuriers-du-temple-perdu/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-montpellier/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-montpellier/"
     },
@@ -12274,7 +12274,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://missionexit.com/salle/la-quete-du-trone/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-montpellier/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-montpellier/"
     },
@@ -12350,7 +12350,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://missionexit.com/salle/alcatraz/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-montpellier/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-montpellier/"
     },
@@ -12445,7 +12445,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "",
+      "website": "https://missionexit.com/salle/psychotik/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-montpellier/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-montpellier/"
     },
@@ -12647,7 +12647,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "5/10",
       "actors": true,
-      "website": "https://escaperoomamersfoort.nl/",
+      "website": "https://escaperoomamersfoort.nl/houseoftwistedminds/",
       "detailUrl": "https://escaperoomers.de/escape-room/house-of-twisted-minds/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-netherlands/"
     },
@@ -12726,7 +12726,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "6/10",
       "actors": true,
-      "website": "https://silenttown.nl/",
+      "website": "https://silenttown.nl/reserveren/",
       "detailUrl": "https://escaperoomers.de/escape-room/the-asylum/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-netherlands/"
     },
@@ -12903,7 +12903,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.thecube.mk/en/room/coming-home",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/"
     },
@@ -12922,7 +12922,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.thecube.mk/en/Room/harry-potter",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/"
     },
@@ -12941,7 +12941,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.thecube.mk/en/room/saw",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/"
     },
@@ -12960,7 +12960,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.thecube.mk/en/Room/the-evil-mansion",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/"
     },
@@ -12979,7 +12979,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.thecube.mk/en/Room/pirates",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/"
     },
@@ -12998,7 +12998,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.thecube.mk/en/Room/indiana-jones",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/"
     },
@@ -13017,7 +13017,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.thecube.mk/en/room/lost-symphony",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/"
     },
@@ -13036,7 +13036,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.thecube.mk/en/Room/dexter",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-north-macedonia/"
     },
@@ -13058,7 +13058,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "8/10",
       "actors": true,
-      "website": "https://www.escape-stories.de/horror-escape-rooms/asylum-of-fear/?lang=en",
+      "website": "https://www.escape-stories.de/gruselige-horror-escape-rooms/asylum-of-fear/",
       "detailUrl": "https://escaperoomers.de/escape-room/asylum-of-fear/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-north-rhine-westphalia/"
     },
@@ -13115,7 +13115,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "6/10",
       "actors": true,
-      "website": "",
+      "website": "https://www.escape-stories.de/gruselige-horror-escape-rooms/the-dark-forest/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-north-rhine-westphalia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-north-rhine-westphalia/"
     },
@@ -13267,7 +13267,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.salzufler-unterwelt.de/escape-room-hidden-chamber/",
       "detailUrl": "https://escaperoomers.de/escape-room/the-hidden-chamber/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/germany/ranked-playlist-north-rhine-westphalia/"
     },
@@ -13818,7 +13818,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "6/10",
       "actors": true,
-      "website": "https://theoneescape.com/en",
+      "website": "https://theoneescape.com/missions-escape-game/le-grand-hotel-de-paris",
       "detailUrl": "https://escaperoomers.de/escape-room/le-grand-hotel-de-paris/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-paris/"
     },
@@ -13998,7 +13998,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://unleashescape.com/",
+      "website": "https://unleashescape.com/nautilus/",
       "detailUrl": "https://escaperoomers.de/escape-room/nautilus-lexpedition-aronnax/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-paris/"
     },
@@ -14039,7 +14039,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": true,
-      "website": "",
+      "website": "https://escapetime-lemans.fr/salles/archeon",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-paris/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-paris/"
     },
@@ -14072,12 +14072,12 @@ window.T2E_PLANNING_DATA = {
       "country": "Frankreich",
       "region": "Paris and Le Mans",
       "coords": null,
-      "duration": 75,
+      "duration": 90,
       "scare": 0,
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://pandore-escape.com/fr/reglement-contes",
       "detailUrl": "https://escaperoomers.de/escape-room/fairy-tale-regulations/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-paris/"
     },
@@ -15017,7 +15017,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "https://www.lockedup.ro/",
+      "website": "https://www.lockedup.ro/rooms/the-amulet",
       "detailUrl": "https://escaperoomers.de/escape-room/the-amulet-of-zorro/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-romania/"
     },
@@ -15074,7 +15074,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "",
+      "website": "https://thevoid.ro/en/tahicardia-2/",
       "detailUrl": "https://escaperoomers.de/escape-room/tahicardia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-romania/"
     },
@@ -15264,7 +15264,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "https://www.lockedup.ro/",
+      "website": "https://www.lockedup.ro/rooms/jigsaw-puzzle",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-romania/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-romania/"
     },
@@ -15720,7 +15720,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": true,
-      "website": "https://escaperoom.dk/en/",
+      "website": "https://escaperoom.dk/downfall/",
       "detailUrl": "https://escaperoomers.de/escape-room/downfall-spy-mission/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-scandinavia/"
     },
@@ -16670,7 +16670,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": true,
-      "website": "",
+      "website": "https://sensperience.com/en/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/"
     },
@@ -16689,7 +16689,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://escape-room.si/en/operacija-povodni-moz/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/"
     },
@@ -16708,7 +16708,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "2/10",
       "actors": false,
-      "website": "",
+      "website": "https://escape-room.si/en/volkodlakova-vrnitev-2/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/"
     },
@@ -16727,7 +16727,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": true,
-      "website": "",
+      "website": "https://escape-room.si/en/circus-the-mysterious-case-of-the-missing-elephant/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/"
     },
@@ -16746,7 +16746,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://maribor.escape-room.si/en/doktor-hannibal/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/"
     },
@@ -16784,7 +16784,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://maribor.escape-room.si/en/escape-igloo/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/"
     },
@@ -16803,7 +16803,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "2/10",
       "actors": true,
-      "website": "",
+      "website": "https://maribor.escape-room.si/en/izbruh/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/"
     },
@@ -16822,7 +16822,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://lasko.escape-room.si/en/pivovarjevo-zlato/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/"
     },
@@ -16879,7 +16879,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://escape-room.si/en/detektivska-agencija/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/"
     },
@@ -16898,7 +16898,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://maribor.escape-room.si/en/redlight-casino/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/"
     },
@@ -16917,7 +16917,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "",
+      "website": "https://maribor.escape-room.si/en/hostel/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-slovenia/"
     },
@@ -17706,7 +17706,7 @@ window.T2E_PLANNING_DATA = {
       "id": "er-strassbourg-1-a-monster-in-the-closed",
       "source": "escaperoomers",
       "rank": 1,
-      "title": "A MONSTER IN THE CLOSED",
+      "title": "A Monster in the Closet",
       "provider": "A Maze In",
       "city": "",
       "country": "Frankreich",
@@ -17717,7 +17717,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://a-maze-in.com/rooms/escape-un-monstre-dans-le-placard/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/"
     },
@@ -17774,7 +17774,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://thelittlereddoor.fr/salles/ghost-chasseurs-de-fantomes/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/"
     },
@@ -17793,7 +17793,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://thelittlereddoor.fr/salles/temple-azteque-prophetie-maya/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/"
     },
@@ -17812,7 +17812,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://a-maze-in.com/rooms/icarus/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/"
     },
@@ -17850,7 +17850,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://thelittlereddoor.fr/salles/le-dernier-casse/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/"
     },
@@ -17869,7 +17869,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://thelittlereddoor.fr/salles/pirates-des-7-mers/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/"
     },
@@ -17888,7 +17888,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://a-maze-in.com/rooms/mamma-mafia/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/"
     },
@@ -17907,7 +17907,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://a-maze-in.com/rooms/404-hacker-not-found/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/"
     },
@@ -17945,7 +17945,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://a-maze-in.com/rooms/asylum-1920/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-strassbourg/"
     },
@@ -18147,7 +18147,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "3/10",
       "actors": true,
-      "website": "https://nextlevelescape.ch/",
+      "website": "https://www.nextlevelescape.ch/the-dark-memories",
       "detailUrl": "https://escaperoomers.de/escape-room/the-dark-memories-of-elisa-doll/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-switzerland/"
     },
@@ -18185,7 +18185,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": true,
-      "website": "https://insidebreakout.com/",
+      "website": "https://insidebreakout.com/yagamis-contract/",
       "detailUrl": "https://escaperoomers.de/escape-room/yagamis-contract/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-switzerland/"
     },
@@ -18454,7 +18454,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "https://hamburg.teambreakout.de/escape-room/escape-room-hamburg/",
+      "website": "https://great-escape-rooms-thessaloniki.gr/en/escape-rooms/cabin-in-the-woods/",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/greece/ranked-playlist-thessaloniki/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/greece/ranked-playlist-thessaloniki/"
     },
@@ -18530,7 +18530,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.escapeall.gr/en/EscapeRoom/Details/the-secret-tomb",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/greece/ranked-playlist-thessaloniki/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/greece/ranked-playlist-thessaloniki/"
     },
@@ -18587,7 +18587,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "7/10",
       "actors": true,
-      "website": "",
+      "website": "https://www.escapeall.gr/en/EscapeRoom/Details/art-of-pain",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/greece/ranked-playlist-thessaloniki/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/greece/ranked-playlist-thessaloniki/"
     },
@@ -18625,7 +18625,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.escapeall.gr/en/EscapeRoom/Details/jain-break",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/greece/ranked-playlist-thessaloniki/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/greece/ranked-playlist-thessaloniki/"
     },
@@ -18682,7 +18682,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.escapeall.gr/en/EscapeRoom/Details/the-lost-temple",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/greece/ranked-playlist-thessaloniki/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/greece/ranked-playlist-thessaloniki/"
     },
@@ -18701,7 +18701,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.escapeall.gr/en/EscapeRoom/Details/illuminati-60min",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/greece/ranked-playlist-thessaloniki/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/greece/ranked-playlist-thessaloniki/"
     },
@@ -18739,7 +18739,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.enigmaescape.fr/manoir-alexander.php",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-toulouse/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-toulouse/"
     },
@@ -18989,7 +18989,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.escapegame.show/#parcours",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-toulouse/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-toulouse/"
     },
@@ -19027,7 +19027,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.escapegame.show/#parcours",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-toulouse/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-toulouse/"
     },
@@ -19065,7 +19065,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": true,
-      "website": "",
+      "website": "https://www.enigmaescape.fr/magien.php",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-toulouse/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-toulouse/"
     },
@@ -19084,7 +19084,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.enigmaescape.fr/le-temple-perdu.php",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-toulouse/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/france/ranked-playlist-toulouse/"
     },
@@ -19122,7 +19122,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "5/10",
       "actors": true,
-      "website": "https://www.forbiddenquest.com/",
+      "website": "https://www.forbiddenquest.com/pages/time-to-float-coming-september-2023",
       "detailUrl": "https://escaperoomers.de/escape-room/time-to-float/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-united-kingdom/"
     },
@@ -19236,7 +19236,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "3/10",
       "actors": true,
-      "website": "https://www.forbiddenquest.com/",
+      "website": "https://www.forbiddenquest.com/pages/dream-house",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-united-kingdom/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/ranked-playlist-united-kingdom/"
     },
@@ -19663,7 +19663,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "4/10",
       "actors": true,
-      "website": "https://crossroadsescapegames.com/",
+      "website": "https://crossroadsescapegames.com/the-weeping-witch/",
       "detailUrl": "https://escaperoomers.de/escape-room/the-weeping-witch/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/usa/ranked-playlist-west-coast-and-south-west/"
     },
@@ -19777,7 +19777,7 @@ window.T2E_PLANNING_DATA = {
       "scareScale": 10,
       "scareLabel": "0/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.hatchescapes.com/lab-rat",
       "detailUrl": "https://escaperoomers.de/ranked-playlists/usa/ranked-playlist-west-coast-and-south-west/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/usa/ranked-playlist-west-coast-and-south-west/"
     },
@@ -19867,12 +19867,12 @@ window.T2E_PLANNING_DATA = {
       "country": "USA",
       "region": "West Coast and South West (CA & AZ)",
       "coords": null,
-      "duration": 60,
+      "duration": 75,
       "scare": 1,
       "scareScale": 10,
       "scareLabel": "1/10",
       "actors": false,
-      "website": "",
+      "website": "https://www.hatchescapes.com/the-nest",
       "detailUrl": "https://escaperoomers.de/escape-room/the-nest/",
       "sourceUrl": "https://escaperoomers.de/ranked-playlists/usa/ranked-playlist-west-coast-and-south-west/"
     }

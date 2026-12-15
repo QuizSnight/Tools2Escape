@@ -161,3 +161,5 @@ node scripts/terpeca-2026-check.mjs
 ```
 
 Der Import akzeptiert nur die vollständige offizielle Rangliste (Ränge 1 bis 100). Bis dahin bleibt die neue Auswahl ausgeblendet. Der Katalog für 2025 und EscapeRoomers bleibt unverändert. Die Dateien werden über das bestehende Vercel-Deployment ausgeliefert.
+
+In **TERPECA & ER** und auf der **Karte** zeigt die Quelle **TERPECA** beide Ausgaben gemeinsam. Doppelte Räume werden nach dem neuesten Rang eingeordnet; der alte Rang wird zusätzlich angezeigt. Nur 2025 gelistete Räume behalten ihren Platz und folgen bei gleicher Rangnummer auf 2026. Die einzelnen Jahrgänge bleiben separat auswählbar.

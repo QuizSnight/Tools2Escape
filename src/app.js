@@ -22,12 +22,18 @@
   const terpeca2026 = planningTerpeca2026?.length === 100 && terpeca2026Ranks.size === 100 &&
     planningTerpeca2026.every((room) => room?.year === 2026 && room.source === "terpeca" &&
       Number.isInteger(room.rank) && room.rank >= 1 && room.rank <= 100) ? planningTerpeca2026 : [];
+  let combinedTerpecaRooms;
   const planningCatalogSources = new Map([
     ["terpeca", { label: `TERPECA ${planningData.terpecaYear || 2025}`, rooms: planningData.terpeca }],
-    ...(terpeca2026.length ? [["terpeca-2026", { label: "TERPECA 2026", rooms: terpeca2026 }]] : []),
+    ...(terpeca2026.length ? [
+      ["terpeca-all", { label: "TERPECA", get rooms() {
+        return combinedTerpecaRooms ??= combineTerpecaRooms(planningData.terpeca, terpeca2026);
+      } }],
+      ["terpeca-2026", { label: "TERPECA 2026", rooms: terpeca2026 }],
+    ] : []),
     ["escaperoomers", { label: "EscapeRoomers", rooms: planningData.escaperoomers }],
   ]);
-  const allPlanningRooms = [...planningCatalogSources.values()].flatMap(({ rooms }) => rooms);
+  const allPlanningRooms = [...planningData.terpeca, ...terpeca2026, ...planningData.escaperoomers];
 
   const seed = window.T2E_SEED_DATA || {
     version: 1,
@@ -2551,6 +2557,64 @@
     return trips[0]?.id || "";
   }
 
+  function terpecaTextKey(value) {
+    return clean(value).normalize("NFKD").toLowerCase().replace(/\p{M}+/gu, "").replace(/[^\p{L}\p{N}]+/gu, "");
+  }
+
+  function terpecaTitleKeys(value) {
+    const title = clean(value);
+    const base = title.replace(/\s*\[[^\]]+\]\s*$/u, "");
+    return new Set([title, base, ...base.split(/\s+\/\s+/u),
+      ...[...title.matchAll(/\[([^\]]+)\]/gu)].map((match) => match[1])].map(terpecaTextKey).filter(Boolean));
+  }
+
+  function terpecaPlaceKey(room) {
+    const provider = terpecaTextKey(clean(room.provider).replace(/\s+\([^()]+\)$/u, ""));
+    const city = terpecaTextKey(room.city);
+    const country = terpecaTextKey(germanCountry(room.country || room.region));
+    return provider && city && country ? [provider, city, country].join("|") : "";
+  }
+
+  function compareCombinedTerpecaRanks(a, b) {
+    return a.rank - b.rank || b.year - a.year || a.title.localeCompare(b.title, "de");
+  }
+
+  function combineTerpecaRooms(older, newer) {
+    const historic = older.map((room) => ({ room, place: terpecaPlaceKey(room), titles: terpecaTitleKeys(room.title) }));
+    const current = newer.map((room) => ({ room, place: terpecaPlaceKey(room), titles: terpecaTitleKeys(room.title) }));
+    const matchedOld = new Set();
+    const previousById = new Map();
+    function connect(matchesTitle) {
+      const pairs = new Map(), reverse = new Map();
+      for (const next of current) {
+        if (!next.place || previousById.has(next.room.id)) continue;
+        const chosen = historic.filter((prior) => !matchedOld.has(prior.room.id) &&
+          next.place === prior.place && matchesTitle(prior, next));
+        pairs.set(next, chosen);
+        for (const prior of chosen) reverse.set(prior, (reverse.get(prior) || 0) + 1);
+      }
+      for (const [next, chosen] of pairs) {
+        if (chosen.length !== 1 || reverse.get(chosen[0]) !== 1) continue;
+        const prior = chosen[0].room;
+        matchedOld.add(prior.id);
+        previousById.set(next.room.id, prior);
+      }
+    }
+    connect((prior, next) => {
+      const key = terpecaTextKey(prior.room.title);
+      return key && key === terpecaTextKey(next.room.title);
+    });
+    connect((prior, next) => [...prior.titles].some((title) => next.titles.has(title)));
+
+    return [
+      ...newer.map((room) => {
+        const previous = previousById.get(room.id);
+        return { ...room, previousTerpecaRank: previous?.rank ?? null };
+      }),
+      ...older.filter((room) => !matchedOld.has(room.id)).map((room) => ({ ...room, year: room.year || 2025 })),
+    ].sort(compareCombinedTerpecaRanks);
+  }
+
   function isPlanningCatalogSource(source) {
     return planningCatalogSources.has(source);
   }
@@ -2715,7 +2779,8 @@
         room.country,
         room.region,
       ].join(" ")).includes(query))
-      .sort((a, b) => a.rank - b.rank || a.title.localeCompare(b.title, "de"));
+      .sort(source === "terpeca-all" ? compareCombinedTerpecaRanks :
+        (a, b) => a.rank - b.rank || a.title.localeCompare(b.title, "de"));
   }
 
   function renderPlanningView() {
@@ -2723,7 +2788,8 @@
     const rooms = filteredPlanningRooms();
     const statusCounts = planningStatusCounts();
     const sourceLabel = planningCatalogSources.get(ui.planningSource)?.label ?? planningCatalogSources.get("terpeca").label;
-    const updatedAt = ui.planningSource === "terpeca-2026" ? window.T2E_TERPECA_2026_UPDATED_AT : planningData.updatedAt;
+    const combined = ui.planningSource === "terpeca-all";
+    const updatedAt = combined || ui.planningSource === "terpeca-2026" ? window.T2E_TERPECA_2026_UPDATED_AT : planningData.updatedAt;
     const updated = updatedAt ? formatDate(updatedAt.slice(0, 10)) : "";
     return `
       <section class="toolbar planning-toolbar">
@@ -2753,15 +2819,15 @@
       ${renderBulkPlanControls("planning")}
       <div class="planning-summary">
         <div><strong>${rooms.length}</strong><span>Treffer aus ${escapeHtml(sourceLabel)}</span></div>
-        <p>${ui.planningSource === "escaperoomers" ? "Top 20 je regionaler Rangliste. Mehrfachplatzierungen bleiben sichtbar." : "Aktuelles internationales Top-100-Ranking."}${updated ? ` Datenstand ${escapeHtml(updated)}.` : ""}</p>
+        <p>${ui.planningSource === "escaperoomers" ? "Top 20 je regionaler Rangliste. Mehrfachplatzierungen bleiben sichtbar." : combined ? "Top 100 aus 2025 und 2026. Bei gleicher Platznummer steht 2026 zuerst." : "Internationales Top-100-Ranking."}${updated ? ` Datenstand ${escapeHtml(updated)}.` : ""}</p>
       </div>
       <section class="planning-list">
-        ${rooms.length ? rooms.map(renderPlanningRoom).join("") : renderEmptyState("Keine passenden Räume gefunden.")}
+        ${rooms.length ? rooms.map((room) => renderPlanningRoom(room, false, combined)).join("") : renderEmptyState("Keine passenden Räume gefunden.")}
       </section>
     `;
   }
 
-  function renderPlanningRoom(room, compact = false) {
+  function renderPlanningRoom(room, compact = false, combined = false) {
     const state = planningRoomState(room);
     const stateLabel = state === "played" ? "Gespielt" : state === "upnext" ? "Up Next" : "Offen";
     const location = [room.city || planningRegionLabel(room.region), germanCountry(room.country)].filter(Boolean).join(" · ");
@@ -2771,12 +2837,13 @@
     return `
       <article class="planning-room ${compact ? "is-compact" : ""} ${bulkPlanningActive("planning") ? "is-selectable" : ""}" data-planning-room="${escapeHtml(room.id)}">
         ${renderBulkPlanCheckbox("planning", "planning", room.id, room.title)}
-        <div class="planning-rank"><span>Platz</span><strong>${room.rank}</strong></div>
+        <div class="planning-rank"><span>Platz</span><strong>${room.rank}</strong>${combined ? `<span>${room.year}</span>` : ""}</div>
         <div class="planning-room__body">
           <div class="planning-room__title">
             <div>
               <h2>${escapeHtml(room.title)}</h2>
               <p>${escapeHtml([room.provider, location].filter(Boolean).join(" · "))}</p>
+              ${combined && room.previousTerpecaRank ? `<p>(Platz ${room.previousTerpecaRank} in 2025)</p>` : ""}
             </div>
             <span class="planning-state is-${state}">${stateLabel}</span>
           </div>
@@ -4058,7 +4125,7 @@
     return `
       <div class="map-room ${bulkPlanningActive("map") ? "is-selectable" : ""}">
         ${renderBulkPlanCheckbox("map", "planning", room.id, room.title)}
-        <div><b>${room.rank}.</b> ${escapeHtml(room.title)}<small>${escapeHtml(room.provider || "")}</small></div>
+        <div><b>${room.rank}.</b> ${escapeHtml(room.title)}<small>${escapeHtml([room.provider, ui.mapSource === "terpeca-all" ? String(room.year) : ""].filter(Boolean).join(" · "))}</small>${ui.mapSource === "terpeca-all" && room.previousTerpecaRank ? `<small>(Platz ${room.previousTerpecaRank} in 2025)</small>` : ""}</div>
         <div>
           ${room.website ? `<a href="${escapeHtml(room.website)}" target="_blank" rel="noreferrer" aria-label="Website öffnen">Link</a>` : `<a href="${escapeHtml(planningRoomSearchUrl(room))}" target="_blank" rel="noreferrer">Suche</a>`}
           ${state === "unplayed" ? `<button type="button" data-planning-upnext="${escapeHtml(room.id)}">+ Up Next</button>` : ""}

@@ -1,0 +1,128 @@
+{
+  "checkedAt": "2026-12-15",
+  "groups": [
+    {
+      "source": "escaperoomers", "provider": "AROOM", "region": "Hungary", "city": "",
+      "sourceUrl": "https://aroom.hu/en", "duration": 60,
+      "rooms": [
+        ["er-hungary-3-deadland", "DEADLAND", "https://aroom.hu/en/escape-rooms/deadland"],
+        ["er-hungary-5-house-of-escobar", "HOUSE OF ESCOBAR", "https://aroom.hu/en/escape-rooms/house-of-escobar"],
+        ["er-hungary-7-pirate-ship", "PIRATE SHIP", "https://aroom.hu/en/escape-rooms/pirate-ship"],
+        ["er-hungary-14-metro", "METRO", "https://aroom.hu/en/escape-rooms/metro"],
+        ["er-hungary-15-ghost-castle", "GHOST CASTLE", "https://aroom.hu/en/escape-rooms/ghost-castle"],
+        ["er-hungary-18-sky-heist", "SKY HEIST", "https://aroom.hu/en/escape-rooms/sky-heist"]
+      ]
+    },
+    {
+      "source": "escaperoomers", "provider": "Illuminati Escape", "region": "Berlin", "city": "",
+      "sourceUrl": "https://www.illuminati-escape.com/escaperoom/berlin/en/", "duration": 60,
+      "rooms": [
+        ["er-berlin-10-titanic-2-0", "TITANIC 2.0", "https://www.illuminati-escape.com/escaperoom/berlin/en/titanik-2.html"],
+        ["er-berlin-11-alien-grill", "ALIEN GRILL", "https://www.illuminati-escape.com/escaperoom/berlin/en/alien-grill.html"],
+        ["er-berlin-14-jackpot", "JACKPOT", "https://www.illuminati-escape.com/escaperoom/berlin/en/jackpot.html"],
+        ["er-berlin-18-cyber-attack", "CYBER ATTACK", "https://www.illuminati-escape.com/escaperoom/berlin/en/cyber-attack.html"]
+      ]
+    },
+    {
+      "source": "escaperoomers", "provider": "Mysteria Escape", "region": "Bremen and Lower Saxony", "city": "Obernkirchen",
+      "sourceUrl": "https://mysteria-escape.de/", "duration": 60,
+      "rooms": [
+        ["er-bremen-and-lower-saxony-3-bermuda-dreieck", "BERMUDA DREIECK", "https://mysteria-escape.de/rooms/bermuda-dreieck/"],
+        ["er-bremen-and-lower-saxony-4-haunted-hotel", "HAUNTED HOTEL", "https://mysteria-escape.de/rooms/haunted-hotel/"],
+        ["er-bremen-and-lower-saxony-19-smart-home-3000", "SMART HOME 3000", "https://mysteria-escape.de/rooms/smart-home-3000/"]
+      ]
+    },
+    {
+      "source": "escaperoomers", "provider": "Skurrilum", "region": "Hamburg", "city": "", "duration": 60,
+      "note": "Gameplay about 60 minutes; the separate 80-minute visit estimate is not gameplay.",
+      "rooms": [
+        ["er-hamburg-2-geisterjager-ernie-hudson-und-die-weinende-frau", "GEISTERJÄGER ERNIE HUDSON UND DIE WEINENDE FRAU", "https://skurrilum.de/the-wailing-woman/"],
+        ["er-hamburg-4-geisterjager-ernie-hudson-und-der-zoo-des-todes", "GEISTERJÄGER ERNIE HUDSON UND DER ZOO DES TODES", "https://skurrilum.de/the-zoo-of-death/"],
+        ["er-hamburg-9-guschis-geile-grotte", "GUSCHIS GEILE GROTTE", "https://skurrilum.de/guschis-seedy-cellar/"],
+        ["er-hamburg-17-die-phantominsel", "DIE PHANTOMINSEL", "https://skurrilum.de/the-phantom-island/"]
+      ]
+    },
+    {
+      "source": "escaperoomers", "provider": "KeyTown", "region": "Hesse, Saarland & Rhineland-Palatinate", "city": "Kaiserslautern",
+      "sourceUrl": "https://keytown.de/en/rooms/", "duration": 60,
+      "rooms": [
+        ["er-hesse-saarland-rhineland-palatinate-3-der-weihnachts-t-raum", "DER WEIHNACHTS(T)RAUM", "https://keytown.de/en/a-christmas-dream/"],
+        ["er-hesse-saarland-rhineland-palatinate-8-1818-rettet-die-union", "1818: RETTET DIE UNION", "https://keytown.de/en/1818-save-the-union/"],
+        ["er-hesse-saarland-rhineland-palatinate-10-2218-rettet-die-welt", "2218: RETTET DIE WELT", "https://keytown.de/en/2218-save-the-world/"],
+        ["er-hesse-saarland-rhineland-palatinate-16-2218-rettet-ihr-wisst-schon", "2218: RETTET IHR WISST SCHON …", "https://keytown.de/en/2218-part-2/"]
+      ]
+    },
+    {
+      "source": "escaperoomers", "provider": "L'Atelier des Énigmes", "region": "Annecy", "city": "", "duration": 60,
+      "rooms": [
+        ["er-annecy-1-celestia-the-forgotten-city", "CELESTIA, THE FORGOTTEN CITY", "https://www.latelierdesenigmes.fr/en/escape-room/celestia-escape/"],
+        ["er-annecy-2-mrs-ming-s-old-shop", "MRS. MING'S OLD SHOP", "https://www.latelierdesenigmes.fr/en/escape-room/mrs-mings-old-shop/"],
+        ["er-annecy-6-charl-e-s-mission", "CHARL-E'S MISSION", "https://www.latelierdesenigmes.fr/en/escape-room/charl-e-mission/"],
+        ["er-annecy-8-the-fisherman-s-treasure", "THE FISHERMAN'S TREASURE", "https://www.latelierdesenigmes.fr/en/escape-room/fisherman-treasure/"]
+      ]
+    },
+    {
+      "source": "escaperoomers", "provider": "Harz Escape", "region": "Central Germany", "city": "Wernigerode", "sourceUrl": "https://www.harz-escape.de/",
+      "note": "Uhrmacherin is advertised as 60-75 minutes. Keep the ranking's 60 rather than inventing a fixed provider time.",
+      "rooms": [
+        ["er-central-germany-4-das-geheimnis-der-uhrmacherin", "DAS GEHEIMNIS DER UHRMACHERIN", "https://www.harz-escape.de/#games"],
+        ["er-central-germany-6-die-zauberprufung", "DIE ZAUBERPRÜFUNG", "https://www.harz-escape.de/#games"],
+        ["er-central-germany-12-das-goldene-buch", "DAS GOLDENE BUCH", "https://www.harz-escape.de/#games"]
+      ]
+    },
+    {
+      "source": "escaperoomers", "provider": "Mission Exit", "region": "Central Germany", "city": "Magdeburg", "sourceUrl": "https://mission-exit.de/",
+      "note": "John Gacy: Das Geheimnis explicitly closed on 2026-10-31. This links its retained original page, not a successor or a booking claim.",
+      "rooms": [
+        ["er-central-germany-7-john-gacy-die-rache", "JOHN GACY: DIE RACHE", "https://mission-exit.de/john-gacy-die-rache/"],
+        ["er-central-germany-8-der-schatz-von-calico-jack", "DER SCHATZ VON CALICO JACK", "https://mission-exit.de/der-schatz-des-calico-jack/"],
+        ["er-central-germany-10-john-gacy-das-geheimnis", "JOHN GACY: DAS GEHEIMNIS", "https://mission-exit.de/john-gacy-das-geheimnis/"],
+        ["er-central-germany-13-der-maya-tempel", "DER MAYA-TEMPEL", "https://mission-exit.de/der-maya-tempel/"]
+      ]
+    },
+    {
+      "source": "escaperoomers", "provider": "TimeBreak", "region": "North Rhine-Westphalia", "city": "Bonn",
+      "rooms": [
+        ["er-north-rhine-westphalia-9-paranormal", "PARANORMAL", "https://www.timebreak-bonn.de/en/rooms/paranormal"],
+        ["er-north-rhine-westphalia-14-yarrums-magische-hutte", "YARRUMS MAGISCHE HÜTTE", "https://www.timebreak-bonn.de/en/rooms/yarrums-magische-huette"]
+      ]
+    },
+    {
+      "source": "escaperoomers", "provider": "The Code Agency", "region": "North Rhine-Westphalia", "city": "Düsseldorf",
+      "note": "Düsseldorf room-specific pages, not the similarly named Hamburg installations. Preserve durations sourced from the ranking.",
+      "rooms": [
+        ["er-north-rhine-westphalia-8-es-ist-zuruck", "ES IST ZURÜCK", "https://www.thecodeagency.de/duesseldorf/escape-rooms/horror-missionen/es-ist-zurueck/"],
+        ["er-north-rhine-westphalia-17-poltergeist", "POLTERGEIST", "https://www.thecodeagency.de/duesseldorf/escape-rooms/horror-missionen/poltergeist/"],
+        ["er-north-rhine-westphalia-20-die-suche-nach-dem-zepter-des-lichts", "DIE SUCHE NACH DEM ZEPTER DES LICHTS", "https://www.thecodeagency.de/duesseldorf/escape-rooms/abenteuer-missionen/zepter-des-lichts/"]
+      ]
+    },
+    {
+      "source": "escaperoomers", "provider": "Open The Door", "region": "Austria", "city": "Vienna",
+      "note": "Previously all three incorrectly linked to Dragon.",
+      "rooms": [
+        ["er-austria-3-der-schatz-des-kolumbus", "DER SCHATZ DES KOLUMBUS", "https://www.openthedoor.at/de/spiele/columbus"],
+        ["er-austria-9-die-hexenhutte", "DIE HEXENHÜTTE", "https://www.openthedoor.at/de/spiele/witch-hut"],
+        ["er-austria-14-mumifiziert", "MUMIFIZIERT", "https://www.openthedoor.at/de/spiele/mummified"]
+      ]
+    },
+    {
+      "source": "escaperoomers", "provider": "De Gouden Kooi", "region": "Belgium", "city": "Mechelen",
+      "rooms": [["er-belgium-10-the-secret-of-saint-rumoldus", "THE SECRET OF SAINT-RUMOLDUS", "https://www.degoudenkooi.be/en/escape-rooms/the-secret-of-saint-rumoldus"]]
+    },
+    {
+      "source": "escaperoomers", "provider": "Escape Rush", "region": "Belgium", "city": "Ixelles",
+      "note": "Previously linked to Botanist Manor. Do not change duration: official Tokyo Lab page conflicts between 60-minute details and 70-minute story.",
+      "rooms": [["er-belgium-14-tokyo-lab", "TOKYO LAB", "https://escaperush.com/tokyo-lab-escape-game-brussels-2?lang=en"]]
+    },
+    {
+      "source": "terpeca", "provider": "The X-Door", "region": "Spanien", "city": "Valencia", "duration": 90,
+      "note": "Correct live URL has three consecutive s characters. Explicit 90-minute gameplay, not the 120-minute visit.",
+      "rooms": [["terpeca-2025-the-hairdressing-40", "The Hairdressing", "https://thexdoor.com/en/the-hairdresssing/"]]
+    },
+    {
+      "source": "terpeca", "provider": "The Push Mystery Rooms", "region": "Belgien", "city": "Dudzele",
+      "note": "Old URL is 404. New official canonical page is /room/; preserve the ranking's historical 90+ minute duration rather than conflating it with the current advertised 100-minute experience.",
+      "rooms": [["terpeca-2025-the-movies-experience-full-90-minute-version-available-since-july-21-2021-23", "The Movies Experience (full 90+ minute version, available since July 21, 2021)", "https://www.pushpushpush.be/room/the-movies-experience/"]]
+    }
+  ]
+}

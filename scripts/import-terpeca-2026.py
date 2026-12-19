@@ -23,7 +23,7 @@ COUNTRIES = {
     "finland": "Finnland", "norway": "Norwegen", "romania": "Rumänien",
     "australia": "Australien", "south korea": "Südkorea", "new zealand": "Neuseeland",
     "argentina": "Argentinien", "brazil": "Brasilien", "china": "China",
-    "japan": "Japan", "malaysia": "Malaysia", "israel": "Israel", "singapore": "Singapur",
+    "chinese mainland": "China", "japan": "Japan", "malaysia": "Malaysia", "israel": "Israel", "singapore": "Singapur",
     "bulgaria": "Bulgarien", "croatia": "Kroatien", "estonia": "Estland",
     "latvia": "Lettland", "lithuania": "Litauen", "slovakia": "Slowakei",
     "slovenia": "Slowenien", "turkey": "Türkei", "cyprus": "Zypern", "malta": "Malta",
@@ -49,7 +49,7 @@ class Winners(HTMLParser):
         cls = attrs.get("class", "").split()
         if tag == "h1":
             self.capture_h1 = True
-        if tag == "article" and "winner-card" in cls:
+        if tag == "article" and "winner-card" in cls and "country-pick" not in cls:
             self.card = {"rank": [], "title": [], "byline": [], "facts": [], "website": ""}
             return
         if self.card is None:
@@ -107,6 +107,13 @@ def validate(html, year, page_url, historic_rooms):
             raise ValueError(f"Incomplete winner fields at rank {expected}")
         city, published_country = location[0], location[-1]
         country = COUNTRIES.get(published_country.lower(), published_country)
+        # One ranked experience can be offered in multiple countries. Keep the
+        # complete published place rather than putting the first city in the last country.
+        if len(location) > 2 and " / " in location[1]:
+            first_country = location[1].split(" / ", 1)[0].lower()
+            if first_country in COUNTRIES:
+                city = ", ".join(location[:-1])
+                country = f"{COUNTRIES[first_country]} / {country}"
         identity = (key(title), key(provider), key(city), key(country))
         if identity in identities:
             raise ValueError(f"Duplicate room identity at rank {expected}")

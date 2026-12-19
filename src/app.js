@@ -2652,6 +2652,11 @@
       return key && key === terpecaTextKey(next.room.title);
     });
     connect((prior, next) => [...prior.titles].some((title) => next.titles.has(title)));
+    // TERPECA 2025 #23 and 2026 #32 are the same full-length Dudzele edition.
+    // Do not match the other EscapeRoomers editions.
+    connect((prior, next) => prior.place === "thepushmysteryrooms|dudzele|belgien" &&
+      terpecaTextKey(prior.room.title) === "themoviesexperiencefull90minuteversionavailablesincejuly212021" &&
+      terpecaTextKey(next.room.title) === "themoviesexperiencefull90minuteversion");
 
     return [
       ...newer.map((room) => {

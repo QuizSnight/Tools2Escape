@@ -84,6 +84,14 @@ if (published.published.length) {
   const previous = actual.map((r) => r.year === 2025 ? r.rank : r.previousTerpecaRank).filter(Boolean).sort((a,b) => a-b);
   assert.deepEqual(Array.from(previous), Array.from({length: 100}, (_, i) => i+1));
   assert.match(published.qa.renderMapView(), /TERPECA 2026 \(100\)/);
+  const movies = actual.filter((r) => r.provider === "The Push Mystery Rooms" &&
+    r.city === "Dudzele" && r.title.startsWith("The Movies Experience"));
+  assert.equal(movies.length, 1, "The same Dudzele edition appears once");
+  assert.equal(movies[0].rank, 32);
+  assert.equal(movies[0].previousTerpecaRank, 23);
+  const cube = actual.find((r) => r.title === "Cube" && r.provider === "The Maze");
+  assert.equal(cube?.year, 2025);
+  assert.equal(cube?.rank, 94);
 } else {
   assert.equal(published.qa.isPlanningCatalogSource("terpeca-2026"), false);
 }
